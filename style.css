@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    background: #f4f4f4;
+}
+
+/* Sidebar */
+nav{
+    width: 220px;
+    height: 100vh;
+    background: #003366;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding-top: 30px;
+}
+
+nav a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px 20px;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background: #0055aa;
+    color: yellow;
+}
+
+/* Main Content */
+.main-content{
+    margin-left: 220px;
+    width: calc(100% - 220px);
+}
+
+/* Header */
+header{
+    background: #0055aa;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sections */
+section{
+    padding: 30px;
+    background: white;
+    margin: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+footer{
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
